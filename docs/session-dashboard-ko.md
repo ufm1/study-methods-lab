@@ -316,7 +316,7 @@ Renkl & Atkinson (2003) 이론 논문 전문 접근은 후속 확인 대상으�
 - **미실시:** 실제 학습자 데이터가 없어 위키 개정의 학습 성취 효과를 검증하지 않음.
 - 분야별 전문 학습 콘텐츠는 사용자 지정 전까지 계속 보류.
 
-### GitHub 변경 및 검증 대기
+### GitHub 변경 및 검증 결과
 
 | 파일 | 이번 변경 |
 |---|---|
@@ -327,3 +327,20 @@ Renkl & Atkinson (2003) 이론 논문 전문 접근은 후속 확인 대상으�
 
 - 변경 후 각 파일을 GitHub에서 다시 읽고 Blob SHA 및 최종 main HEAD를 검증해야 한다.
 - 문서 변경은 완료 여부를 파일 재조회로 확인하며, 외부 링크 검사·학습자 실험·지연 평가는 완료로 간주하지 않는다.
+
+
+### 쓰기 후 독립 재조회 — 완료
+
+네 변경 파일을 `main`에서 다시 읽고 본문 핵심 항목과 Blob SHA를 확인했다.
+
+| 파일 | 최종 Blob SHA |
+|---|---|
+| `research/learning-science/README.md` | `389b2988e5530a18ba6644f738230f5aa93ddaec` |
+| `wiki/learning-science/study-methods-evidence-matrix-ko.md` | `f4bc1c15b9c1f0db5a23075cddf90742cc396873` |
+| `docs/ai-recursive-improvement-ko.md` | `53ab7bb48ff4d63e32b07a9d14bb0acf826382ae` |
+| `docs/session-dashboard-ko.md` | 이 최종 검증 기록을 포함한 후속 Blob SHA는 별도 최종 재조회 결과로 확정한다. |
+
+- 변경 커밋: `2b8e7df8134b625347e16ec29129230d0e52436b`, `d21588ef9b505d5b14ebede331ebaedd75defa6f`, `989940f396174b584fb0ec51c97f6ae17fc92bb9`, `d140a461d366e91292972fa8a8acb143e8625f27`.
+- 정적 링크 감사 재실행: 연구 레지스터 URL 44개/DOI 23개, 대조표 URL 26개/DOI 21개. URL 구문 오류 0, 문서 내 중복 DOI 0. 대조표 상대 링크 2개 모두 저장소 내 파일로 확인. 대조표 DOI 21개는 연구 레지스터에도 모두 존재.
+- 외부 URL의 HTTP 도달성 및 DOI 대상 서지 일치 전체 검사는 여전히 미실시.
+- 최종 main HEAD 및 대시보드 자체 Blob SHA는 대시보드 이 기록을 쓴 뒤 재조회해 확정한다.
