@@ -118,6 +118,12 @@
 
 ## 9. 근거 자료
 
+실제 초·중등 교실을 대상으로 한 2026년 메타분석도 확인했다. 53개 연구, 7,303명 자료에서 인출 연습·간격 연습·교차 연습의 평균 효과를 보고했지만, 과제와 피드백 조건에 따라 효과가 달라졌다. 따라서 세 방법을 무조건 같은 방식으로 적용하지 않고 학습 목표에 맞게 선택한다.
+
+- Ruitenburg et al. (2026), *Educational Psychology Review*, DOI: https://doi.org/10.1007/s10648-026-10225-5
+- Donoghue & Hattie (2021), DOI: https://doi.org/10.3389/feduc.2021.581216
+
+
 자세한 서지와 연구별 한계는 [학습과학 연구 근거 목록](../../research/learning-science/README.md)을 참고한다.
 
 - Dunlosky et al. (2013), DOI: https://doi.org/10.1177/1529100612453266
