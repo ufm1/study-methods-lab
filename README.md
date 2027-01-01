@@ -8,7 +8,9 @@
 ## 위키 바로가기
 
 ### 분야별 지식
-- [학습과 공부법 — 근거 기반 공부법](wiki/learning-science/evidence-based-study-ko.md)
+- [공부의 전체 지도](wiki/learning-science/study-system-map-ko.md)
+- [공부법별 상세 카탈로그](wiki/learning-science/study-methods-catalog-ko.md)
+- [학습과 공부법 — 기존 입문 안내서](wiki/learning-science/evidence-based-study-ko.md)
 - [수학](wiki/mathematics/)
 - [과학](wiki/science/)
 - [프로그래밍](wiki/programming/)
@@ -17,6 +19,8 @@
 - [연구·자료 판단](wiki/research-methods/)
 
 ### 운영·품질 기준
+- [분야별 학습 설계 분류 체계](docs/domain-learning-taxonomy-ko.md)
+- [AI 재귀개선 작업 운영 체계](docs/ai-recursive-improvement-ko.md)
 - [위키 구조와 분야 분류](docs/wiki-structure-ko.md)
 - [편집·근거·품질 기준](docs/editorial-standards-ko.md)
 - [재귀개선 모방 운영 절차](docs/recursive-improvement-ko.md)
