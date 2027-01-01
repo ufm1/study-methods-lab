@@ -160,7 +160,7 @@
 - Renkl, Atkinson, Maier & Staley (2002), *From Example Study to Problem Solving: Smooth Transitions Help Learning*. DOI: https://doi.org/10.1080/00220970209599510
 - Atkinson, Renkl & Merrill (2003), *Transitioning From Studying Examples to Solving Problems: Effects of Self-Explanation Prompts and Fading Worked-Out Steps*. DOI: https://doi.org/10.1037/0022-0663.95.4.774
 - 핵심 내용: 초기에 완성된 풀이 예제가 유용할 수 있으며, 학습이 진행되면 풀이 단계를 점진적으로 제거해 독립 문제 해결로 전환한다. 자기 설명 프롬프트를 함께 사용한 연구는 근거리·원거리 전이에서 긍정적 결과를 보고했다.
-- 확인 범위: Renkl et al. (2002)와 Atkinson et al. (2003)은 공개 PDF 전문 전체 확인. Renkl & Atkinson (2003) 이론 논문은 출판사 초록·학술 레코드만 확인했으며 전문 전체는 UNKNOWN.
+- 확인 범위: Renkl et al. (2002)와 Atkinson et al. (2003)은 공개 PDF 전문 전체 확인. Renkl & Atkinson (2003)은 ResearchGate에 Alexander Renkl이 2014-02-12 업로드한 공개 저자 콘텐츠 전문 전체 확인. 출판사 직접 전문 접근은 제한 상태로 별도 구분.
 - 주의: 근거리 전이와 원거리 전이를 구분하고, 숙련도에 따라 예제 지원을 줄인다.
 
 ### 13. 구체적 예시와 추상화 관련 보완 자료
@@ -218,7 +218,7 @@
 ### Renkl & Atkinson (2003) — 이론 논문
 - DOI: https://doi.org/10.1207/S15326985EP3801_3 ; 출판사: https://www.tandfonline.com/doi/abs/10.1207/S15326985EP3801_3
 - 연구 성격: 인지부하 관점에서 예제 학습에서 문제 해결로의 점진적 전환을 설명하고 관련 실증 근거를 종합.
-- 판독: 출판사 초록·학술 레코드 확인. 전문 전체는 **UNKNOWN**.
+- 판독: ResearchGate 저자 업로드 공개 전문 전체 확인(2014-02-12 업로드 표시). 출판사 직접 전문은 제한 접근으로 구분.
 
 ### Ebner et al. (2024) — 전문 확인
 - DOI: https://doi.org/10.1177/09388982241292299 ; 출판사 공개 전문: https://journals.sagepub.com/doi/full/10.1177/09388982241292299
