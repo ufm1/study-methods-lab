@@ -38,17 +38,20 @@
 2. Ruitenburg et al. (2026), *Educational Psychology Review*, 53개 학교 연구·7,303명. 인출 연습 g=0.37, 간격 연습 g=0.20, 교차 연습 g=0.40. 효과는 지식 유형·평가 형식·피드백 등 조건에 따라 달라진다. DOI: https://doi.org/10.1007/s10648-026-10225-5
 3. Radović et al. (2026), *Frontiers in Education*, 39개 논문·41개 실험 조건·124개 효과. SRL 지원 수준과 결과의 관련성을 보고했으나, 이질성·출판 편향 가능성·연구 수 및 분석상 한계가 있다. DOI: https://doi.org/10.3389/feduc.2026.1852722
 
-## 이번 회차 반영 계획
+## 이번 회차 실제 반영 및 GitHub 커밋
 
-- `research/learning-science/README.md`: 2026년 SRL 지원 수준 메타분석과 근거 기반 운영 규칙 추가
-- `wiki/learning-science/evidence-based-study-ko.md`: 계획-수행-성찰 순환 예제, 전문 설명, 연습문제, 정답·해설, 지연 독립 검증 추가. 중복 절 번호 수정
-- `docs/session-dashboard-ko.md`: 이번 회차 실제 기준과 다섯 축 상태로 전면 갱신
+| 파일 | 변경 커밋 | 최종 확인 Blob SHA | 변경 내용 |
+|---|---|---|---|
+| `research/learning-science/README.md` | `76190cd1ac3ece149e1af355d60988084029d859` | `46606a3592165844c466c07e548ebad6ab2401f8` | Radović et al. (2026) 연구 및 공통 설계 규칙 추가 |
+| `wiki/learning-science/evidence-based-study-ko.md` | `a6926354a637f1c400bafb0200914e4a2f73a39d` | `d3067dc493a74e06971e51e413062b02177afe97` | SRL 예제·전문 설명·연습·정답·지연 검증 추가, 절 번호 수정 |
+| `docs/recursive-improvement-ko.md` | `b523da557ecfe0c890a971c6418dcbf36f7cd19e` | `a925f4817279a91282653389724bfe091f3b8b40` | 학습 모니터링 최소 규칙과 AI 작업 안전장치 추가 |
+| `docs/session-dashboard-ko.md` | 이번 최종 갱신에서 확정 | 재조회 후 기록 | 현재 회차의 실제 기준·축별 결과·검증 내역 기록 |
 
 ## 검증 결과
 
 - 작업 시작 HEAD: `0611d9d8d73efdd5d9c57af62dbd990333d5d092`
-- 수정 파일의 새 Blob SHA 및 커밋 SHA: 쓰기 후 재조회 결과로 기록한다.
-- GitHub 문서 재조회: 쓰기 후 수행한다.
+- 수정 파일 4개 모두 쓰기 응답을 받았고, GitHub main에서 다시 읽어 Blob SHA와 핵심 문구를 확인했다.
+- 요약판 자체의 최종 커밋 및 Blob SHA는 이번 마지막 갱신 후 재조회 결과로 확정한다.
 - 링크 자동검사·문제 세트의 실제 학습자 실행·성적 측정: 수행하지 않음.
 - 개인에게 가장 적합한 복습 간격과 이 위키 운영 절차 자체의 학습 효과: UNKNOWN.
 
