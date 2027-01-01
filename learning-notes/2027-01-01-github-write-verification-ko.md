@@ -48,4 +48,7 @@
 
 - 사전 확인: 기본 브랜치와 기존 README를 읽었다.
 - 대상 경로: `learning-notes/2027-01-01-github-write-verification-ko.md`
-- 검증 결과: 커밋 후 GitHub에서 다시 읽어 확인한다.
+- 생성 커밋: `b9b52e6f417b50c3d7db2a7c11bee6035a8b7b9f`
+- 사후 검증: GitHub의 `main`에서 파일을 다시 읽었고, 본문과 새 파일의 Blob SHA를 확인했다.
+- 파일 Blob SHA: `b18e9dcfa13eee5e188c47892f2c3a5492917fac`
+- 최종 상태: 쓰기 및 재읽기 검증 성공.
