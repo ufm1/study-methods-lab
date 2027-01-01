@@ -34,8 +34,8 @@
 
 ### 이번 회차에서 새로 확인한 자료
 - Bisra et al. (2018), *Inducing Self-Explanation: A Meta-Analysis*. 정확한 DOI는 10.1007/s10648-018-9434-x (기존 9444-x는 오기). 64개 보고서·69개 효과 크기·5,917명, g=.552, 95% CI [.454,.650], I²=65.42%. 공개 PDF 전문 전체 확인.
-- Macnamara, Hambrick & Oswald (2014), *Deliberate Practice and Performance in Music, Games, Sports, Education, and Professions: A Meta-Analysis*. PubMed 서지·초록 확인. 전문 전체 확인은 UNKNOWN.
-- Van der Kleij, Feskens & Eggen (2015), 컴퓨터 기반 피드백 메타분석. 출판사 초록·서지 확인. 전문 전체 확인은 UNKNOWN.
+- Macnamara, Hambrick & Oswald (2014), *Deliberate Practice and Performance in Music, Games, Sports, Education, and Professions: A Meta-Analysis*. 공개 PDF 전문 및 2018 corrigendum 확인. 정정 후 전체 r=.38, 설명 분산 14%; 분야별 24/23/20/5/1%.
+- Van der Kleij, Feskens & Eggen (2015), 컴퓨터 기반 피드백 메타분석. JSTOR/AERA 공개 아카이브 PDF 37쪽 전문 확인. SAGE 출판사 직접 전문 접근은 제한 상태.
 - Renkl et al. (2002), Atkinson et al. (2003): 공개 PDF 전문 확인. Renkl & Atkinson (2003): 출판사 초록·학술 레코드 확인. 해당 이론 논문의 전문 전체는 UNKNOWN.
 - Weinstein et al. (2018), *Teaching the science of learning*: 공개 전문에서 구체적 예시 설명을 확인. 이는 전략별 메타분석이 아닌 종합 설명 자료다.
 - Ebner et al. (2024), 수학 CRA 접근 메타분석: 출판사 공개 전문 확인. 30개 단일사례 연구, 학생 116명, Tau-BC 0.9965. 범용 구체적 예시 전략으로 일반화하지 않음.
@@ -83,7 +83,7 @@
 ## 6. 미확인·미실시 사항
 
 - 구체적 예시 전략만을 대상으로 한 범용 메타분석의 효과 크기: **UNKNOWN**.
-- 이번에 추가 확인한 Bisra, Macnamara, Van der Kleij 및 일부 worked-example 연구의 출판사 전문 전체 독립 검토: **UNKNOWN** (확인 범위는 각 항목에 명시).
+- Renkl & Atkinson (2003) 이론 논문의 전문 전체: **UNKNOWN**. 나머지 주요 연구의 공개 PDF 또는 아카이브 전문은 이번 회차에 확인했으며, 출판사 직접 전문 접근이 제한된 경우 별도로 표기.
 - 개인별 최적 복습 간격·전략 조합: **UNKNOWN** (실제 지연 학습 데이터 없음).
 - 이 통합 루틴 패키지 자체의 직접 비교 실험: **미실시**.
 - 특정 분야(회로·펌웨어·언어 등) 전문 학습 자료: **이번 범위에서 미실시**. 분야 분류 체계만 유지한다.
@@ -95,9 +95,9 @@
 - Carpenter, Pan & Butler (2022). [DOI](https://doi.org/10.1038/s44159-022-00089-1) — 간격·인출 리뷰.
 - Donoghue & Hattie (2021). [Open access](https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2021.581216/full) — 10개 기법 메타분석.
 - Ruitenburg et al. (2026). [Open access](https://doi.org/10.1007/s10648-026-10225-5) — 실제 학교 교실 메타분석.
-- Bisra et al. (2018). [ERIC record](https://eric.ed.gov/?id=EJ1186664) — 자기 설명 프롬프트 메타분석.
-- Macnamara, Hambrick & Oswald (2014). [PubMed](https://pubmed.ncbi.nlm.nih.gov/24986855/) — 의도적 연습 메타분석.
-- Van der Kleij, Feskens & Eggen (2015). [DOI](https://doi.org/10.3102/0034654314564881) — 컴퓨터 기반 피드백 메타분석.
+- Bisra et al. (2018). [DOI](https://doi.org/10.1007/s10648-018-9434-x) — 자기 설명 프롬프트 메타분석.
+- Macnamara, Hambrick & Oswald (2014). [DOI](https://doi.org/10.1177/0956797614535810), [2018 corrigendum](https://doi.org/10.1177/0956797618769891) — 의도적 연습 메타분석 및 정정.
+- Van der Kleij, Feskens & Eggen (2015). [DOI](https://doi.org/10.3102/0034654314564881) — 컴퓨터 기반 피드백 메타분석; 전문 접근은 대조표 §8 참조.
 - Renkl & Atkinson (2003). [DOI](https://doi.org/10.1207/S15326985EP3801_3) — 풀이 예제에서 독립 문제 해결로의 전환.
 - Renkl et al. (2002). [DOI](https://doi.org/10.1080/00220970209599510) — 단계 제거 예제 연구.
 - Atkinson, Renkl & Merrill (2003). [DOI](https://doi.org/10.1037/0022-0663.95.4.774) — 자기 설명 프롬프트와 풀이 단계 제거.
