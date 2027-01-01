@@ -281,3 +281,5 @@ Renkl & Atkinson (2003) 이론 논문 전문 접근은 후속 확인 대상으�
 - 대조표의 과거 회차 설명에 남아 있던 'Macnamara 전문 UNKNOWN', 'Van der Kleij 전문 UNKNOWN' 문구를 이번 회차 결과와 일치하도록 정정.
 - 대조표 참고문헌의 Bisra DOI를 정확한 `10.1007/s10648-018-9434-x`로 연결하고, Macnamara 2018 corrigendum 링크를 추가.
 - 수정 커밋: `349a4a5e5c6ace72feecece82c084dface37a496`; Blob SHA: `5455a8f7f5fe0d28db8e22ec9d88c2104467c4a1`.
+- 연구 레지스터의 과거 개별 연구 항목에도 이전 접근 수준이 남아 있어, Bisra·Macnamara·Van der Kleij·Renkl/Atkinson·Ebner의 상태를 이번 회차 결과와 일치하도록 정정.
+- 정정 커밋: `85a1334949b45213fcda2d2ee42023b9949b1bd2`; Blob SHA: `30889393f50a7744f90038c05073e2af4d18a051`.
