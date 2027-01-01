@@ -43,12 +43,28 @@
 - 핵심 내용: 인출 연습, 간격 연습, 교차·다양한 연습, 요약·그림, 설명과 가르치기 등을 유망한 학습 전략으로 정리한다.
 - 이 위키의 활용: 개인의 공부 기술을 교실·사회·문화적 맥락과 연결한다.
 
-### 5. Agarwal, Nunes & Blunt (2021) — 학습 기법 메타분석
+### 5. Donoghue & Hattie (2021) — 학습 기법 10종 메타분석
 
-- 제목: *Retrieval Practice Consistently Benefits Student Learning: a Systematic Review of Applied Research in Schools and Classrooms*
-- 주의: 이 항목은 원문 서지정보와 실제 검토 범위를 추가 확인한 뒤 상세 요약을 확정한다.
-- 관련 탐색 자료: https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2021.581216/full
-- 상태: 서지·연구 질문의 정확한 일치 여부 재확인 필요(UNKNOWN).
+- 제목: *A Meta-Analysis of Ten Learning Techniques*
+- 학술지: Frontiers in Education, 6 (2021)
+- DOI: https://doi.org/10.3389/feduc.2021.581216
+- 원문: https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2021.581216/full
+- 연구 규모: 242개 연구, 1,619개 효과, 169,179명 참가자
+- 핵심 내용: 분산 연습과 연습 시험의 평균 효과가 상대적으로 컸다. 다만 분석 대상의 상당 부분이 표면적·사실적 학습 결과였으므로 깊은 이해나 관계적 사고에 그대로 일반화할 때 주의가 필요하다.
+- 주의: 연구별 피드백 유무, 전이 거리, 학습자 특성 등 조절 요인이 있다.
+
+### 6. Ruitenburg et al. (2026) — 실제 초·중등 교실에서의 3가지 연습법 메타분석
+
+- 제목: *A Meta-Analysis of the Effectiveness and Boundary Conditions of Retrieval Practice, Distributed Practice, and Interleaved Practice in Authentic School Classrooms*
+- 학술지: Educational Psychology Review, 38, Article 137 (2026)
+- 발행일: 2026-10-29
+- DOI: https://doi.org/10.1007/s10648-026-10225-5
+- 원문: https://link.springer.com/article/10.1007/s10648-026-10225-5
+- 연구 규모: 2006~2024년 발표된 53개 연구, 233개 효과 크기, 참가자 7,303명
+- 핵심 결과: 인출 연습 g=0.37, 간격 연습 g=0.20, 교차 연습 g=0.40의 평균 효과를 보고했다.
+- 중요한 조건: 지식 유형, 사후 평가 형식, 학습과 시험의 형식 일치, 복습 간격, 피드백 제공과 시점 등에 따라 결과가 달라졌다.
+- 이 위키의 활용: 초·중등 실제 교실에 적용할 때 "모든 사람에게 같은 방법"이라는 접근을 피하고, 과제와 피드백 조건에 맞춰 학습법을 선택한다.
+- 주의: 효과 크기는 이 연구에 포함된 교실 연구의 평균이며, 개인의 성적 향상률을 뜻하지 않는다.
 
 ## 후속 연구를 반영할 때의 원칙
 
