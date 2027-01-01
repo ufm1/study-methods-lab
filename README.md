@@ -20,6 +20,7 @@
 - [위키 구조와 분야 분류](docs/wiki-structure-ko.md)
 - [편집·근거·품질 기준](docs/editorial-standards-ko.md)
 - [재귀개선 모방 운영 절차](docs/recursive-improvement-ko.md)
+- [회차별 재귀개선 요약판](docs/session-dashboard-ko.md)
 - [학습과학 연구 근거 목록](research/learning-science/README.md)
 - [학습 실험 및 검증 기록](learning-notes/2027-01-01-github-write-verification-ko.md)
 
