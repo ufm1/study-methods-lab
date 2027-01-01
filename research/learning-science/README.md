@@ -131,7 +131,7 @@
 - 연구 규모: 64개 연구 보고서, 69개 효과 크기.
 - 핵심 결과: 자기 설명 프롬프트의 랜덤효과 가중 평균 g=0.55.
 - 분석 변수: 과제 유형(문제 해결·풀이 예제·텍스트 학습), 교과, 교육 수준, 유도 방식, 중재 기간 등.
-- 확인 범위: 이번 회차에서는 ERIC 서지·초록 및 공개 논문 레코드를 대조했다. 출판사 전문 전체를 독립 검토했는지는 UNKNOWN.
+- 확인 범위: 공개 PDF 전문 전체 확인. DOI는 10.1007/s10648-018-9434-x이며 기존 9444-x 표기는 오기.
 - 주의: 평균 효과를 모든 자기 설명 활동이나 모든 학습 과제에 일반화하지 않는다.
 
 ### 10. Macnamara, Hambrick & Oswald (2014) — 의도적 연습과 수행 메타분석
@@ -141,7 +141,7 @@
 - DOI: https://doi.org/10.1177/0956797614535810
 - PubMed: https://pubmed.ncbi.nlm.nih.gov/24986855/
 - 핵심 결과: 의도적 연습이 수행 분산을 설명한 비율은 게임 26%, 음악 21%, 스포츠 18%, 교육 4%, 직업 1% 미만.
-- 확인 범위: PubMed 서지·초록 확인. 전문 전체 검토는 UNKNOWN.
+- 확인 범위: 공개 PDF 전문 및 2018 공식 corrigendum 전문 확인. 정정된 효과값을 사용.
 - 주의: 분산 설명량은 개인의 향상률이나 연습만으로 성과가 결정된다는 인과 주장과 다르다. 2018년 정오표 존재도 함께 기록한다.
 
 ### 11. Van der Kleij, Feskens & Eggen (2015) — 컴퓨터 기반 피드백 메타분석
@@ -151,7 +151,7 @@
 - DOI: https://doi.org/10.3102/0034654314564881
 - 연구 규모: 40개 연구, 70개 효과 크기.
 - 핵심 결과: 설명형 피드백 EF=0.49, 정답 제공 KCR=0.32, 정오 여부 KR=0.05. 설명형 피드백은 고차 학습 결과에서 특히 더 효과적이었다.
-- 확인 범위: 출판사 페이지 초록·서지 확인. 전문 전체 검토는 UNKNOWN.
+- 확인 범위: JSTOR/AERA 공개 아카이브 PDF 37쪽 전문 확인. SAGE 출판사 직접 전문 접근은 제한 상태.
 - 주의: 컴퓨터 기반 문항별 피드백이라는 범위를 넘어 모든 피드백 상황으로 일반화하지 않는다.
 
 ### 12. 풀이 예제와 독립 문제 해결 전환 연구
@@ -160,7 +160,7 @@
 - Renkl, Atkinson, Maier & Staley (2002), *From Example Study to Problem Solving: Smooth Transitions Help Learning*. DOI: https://doi.org/10.1080/00220970209599510
 - Atkinson, Renkl & Merrill (2003), *Transitioning From Studying Examples to Solving Problems: Effects of Self-Explanation Prompts and Fading Worked-Out Steps*. DOI: https://doi.org/10.1037/0022-0663.95.4.774
 - 핵심 내용: 초기에 완성된 풀이 예제가 유용할 수 있으며, 학습이 진행되면 풀이 단계를 점진적으로 제거해 독립 문제 해결로 전환한다. 자기 설명 프롬프트를 함께 사용한 연구는 근거리·원거리 전이에서 긍정적 결과를 보고했다.
-- 확인 범위: 출판사·학술 레코드의 초록과 공개 자료를 확인. 각 논문의 전문 전체 검토는 UNKNOWN.
+- 확인 범위: Renkl et al. (2002)와 Atkinson et al. (2003)은 공개 PDF 전문 전체 확인. Renkl & Atkinson (2003) 이론 논문은 출판사 초록·학술 레코드만 확인했으며 전문 전체는 UNKNOWN.
 - 주의: 근거리 전이와 원거리 전이를 구분하고, 숙련도에 따라 예제 지원을 줄인다.
 
 ### 13. 구체적 예시와 추상화 관련 보완 자료
@@ -168,7 +168,7 @@
 - Weinstein et al. (2018), *Teaching the Science of Learning*. 공개 전문: https://pmc.ncbi.nlm.nih.gov/articles/PMC5780548/
 - Ebner et al. (2024), *A Meta-Analytic Review of the Concrete-Representational-Abstract Math Approach*. DOI: https://doi.org/10.1177/09388982241292299
 - 핵심 내용: 구체적 예시는 추상 개념을 기존 지식·사례와 연결하는 교수 전략으로 소개된다. CRA 메타분석은 수학의 구체물→표상→추상 교수 접근을 30개 단일사례 설계 연구에서 검토했다.
-- 확인 범위: Weinstein et al. 공개 전문 확인, Ebner et al. 서지·초록 확인. CRA 전문 전체 검토는 UNKNOWN.
+- 확인 범위: Weinstein et al. 공개 전문 및 Ebner et al. SAGE 출판사 공개 전문 전체 확인.
 - 주의: CRA 결과를 범용 예시 전략의 효과 크기로 바꾸어 표현하지 않는다. 범용 구체적 예시 전략의 단일 평균 효과는 UNKNOWN.
 
 ## 14. 2027-01-01 원문 재검토 및 정정 사항
