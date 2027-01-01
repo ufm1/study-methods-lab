@@ -10,6 +10,7 @@
 ### 분야별 지식
 - [공부의 전체 지도](wiki/learning-science/study-system-map-ko.md)
 - [공부법별 상세 카탈로그](wiki/learning-science/study-methods-catalog-ko.md)
+- [공부법 10종 연구 근거 대조표](wiki/learning-science/study-methods-evidence-matrix-ko.md)
 - [학습과 공부법 — 기존 입문 안내서](wiki/learning-science/evidence-based-study-ko.md)
 - [수학](wiki/mathematics/)
 - [과학](wiki/science/)
